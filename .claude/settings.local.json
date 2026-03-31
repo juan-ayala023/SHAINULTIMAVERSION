@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(powershell -Command \"\\(Get-Content ''src/views/Profile.jsx''\\) -replace ''console\\\\.\\(log|warn|error\\)\\\\\\([^\\)]*\\\\\\);?'', '''' | Set-Content ''src/views/Profile.jsx''\")",
+      "Bash(copy:*)",
+      "Bash(where:*)",
+      "Bash(python:*)",
+      "Bash(npx sharp-cli:*)",
+      "Bash(node -e:*)",
+      "Bash(npx -y sharp:*)",
+      "Bash(npm install:*)",
+      "Bash(npx vite build:*)",
+      "Bash(xargs grep:*)"
+    ]
+  }
+}
